@@ -13,7 +13,10 @@
 # Kleaf fragment check fails with
 #   CONFIG_IPC_NS: actual '', expected 'y' from common/wild_defconfig.fragment
 CONFIG_PID_NS=y
-
+CONFIG_UTS_NS=y
+CONFIG_NET_NS=y
+CONFIG_TIME_NS=y
+CONFIG_PROC_CHILDREN=y
 # optional but recommended: docker's unsafe procfs check
 CONFIG_USER_NS=y
 # HW access
