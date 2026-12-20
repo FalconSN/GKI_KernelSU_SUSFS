@@ -169,12 +169,13 @@ jobs:
 
       - name: Initialize Config Fragment
         uses: ./.github/actions/initialize-config-fragment
-      - name: Spoof /proc/config.gz With Stock Config
-        uses: ./.github/actions/stock-config
-        with:
-          version: ${{ inputs.version }}
-          page_size: ${{ inputs.page_size }}
-          stock_config_dir: stock-configs
+      
+      # - name: Spoof /proc/config.gz With Stock Config
+      #  uses: ./.github/actions/stock-config
+      #  with:
+      #    version: ${{ inputs.version }}
+      #    page_size: ${{ inputs.page_size }}
+      #  stock_config_dir: stock-configs
 
       - name: Set Build Timestamp from Kernel Commit
         uses: ./.github/actions/set-build-timestamp-from-kernel-commit
