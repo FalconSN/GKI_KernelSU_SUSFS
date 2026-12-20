@@ -17,6 +17,12 @@ CONFIG_UTS_NS=y
 CONFIG_NET_NS=y
 CONFIG_TIME_NS=y
 CONFIG_PROC_CHILDREN=y
+
+# for virtual machines
+CONFIG_DRM_VIRTIO_GPU=y
+CONFIG_UDMABUF=y
+CONFIG_VIRTIO_BALLOON=y
+
 # optional but recommended: docker's unsafe procfs check
 CONFIG_USER_NS=y
 # HW access
